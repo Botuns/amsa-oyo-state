@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  /* Refined Green Monochrome Palette - More Earthy/Premium */
+  --color-primary-50: #f2fcf5;
+  --color-primary-100: #e1f7e7;
+  --color-primary-200: #c5eccf;
+  --color-primary-300: #98daac;
+  --color-primary-400: #62c081;
+  --color-primary-500: #3ba062;
+  --color-primary-600: #2b824c;
+  --color-primary-700: #26683f;
+  --color-primary-800: #225235;
+  --color-primary-900: #1d442e;
+  --color-primary-950: #0e2518;
+
+  /* Typography - Inter Font with tighter tracking options */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --spacing-container: 1rem;
+}
+
+/* Base Styles */
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-primary-50);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  color: var(--color-primary-900);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form Input Base Styles - Ultra Clean */
+input,
+select,
+textarea {
+  outline: none;
+  box-shadow: none !important;
+  font-feature-settings: "cv11", "ss01";
+}
+
+/* Custom Selection Color */
+::selection {
+  background-color: var(--color-primary-200);
+  color: var(--color-primary-900);
+}
+
+/* Custom Scrollbar - Thinner and cleaner */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-200);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-400);
+}
